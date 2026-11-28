@@ -1,59 +1,60 @@
-# 👋 Hello, I'm Mahdi Islam
-### 🚀 CST Student | Founder of MI Tech Arsenal | AI Architect
+# Mahdi Islam Musanna
 
-I am a 3rd-semester **Computer Science and Technology** student. I specialize in Python development and am currently architecting **Yelena**, a custom RAG-based AI assistant.
+### CST Student | Native Android Developer | Local AI & Systems Builder | Founder of MI Tech Arsenal
+
+Computer Science and Technology (CST) student and Class Representative based in Savar, Dhaka, Bangladesh. I build lightweight, high-performance native Android applications, orchestrate local self-hosted LLM and agentic workflows, and publish technical guides under **MI Tech Arsenal**.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-mi--musanna.github.io-0A66C2?style=for-the-badge&logo=githubpages&logoColor=white)](https://mi-musanna.github.io)
+[![Blog](https://img.shields.io/badge/Blog-MI_Tech_Arsenal-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://mitecharsenal.blogspot.com)
+[![Links](https://img.shields.io/badge/Connect-Taplink-111111?style=for-the-badge&logo=linktree&logoColor=white)](https://taplink.cc/mi2007)
 
 ---
 
-## 🛠️ My Tech Stack & Arsenal
+## Tech Stack & Arsenal
 
-### 💻 Development & AI Architecture
+### Native Android & App Architecture
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) |
-| **AI/ML** | ![RAG](https://img.shields.io/badge/RAG-Architecture-FF6F00?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt-Mastery-7B1FA2?style=for-the-badge) |
-| **Tools** | ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
+| **Languages** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white) |
+| **UI & Persistence** | ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white) ![XML](https://img.shields.io/badge/XML_%2F_ViewBinding-3DDC84?style=for-the-badge&logo=android&logoColor=black) ![Room DB](https://img.shields.io/badge/Room_DB-00897B?style=for-the-badge&logo=android&logoColor=white) ![Material 3](https://img.shields.io/badge/Material_3-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white) |
 
-### 🎨 Creative Production (MI Tech Arsenal)
+### Web, Local AI & Agentic Workflows
+| Category | Technologies |
+| :--- | :--- |
+| **Web & Scripting** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) |
+| **AI & Agents** | ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Hermes Agent](https://img.shields.io/badge/Hermes_Agent-5E35B1?style=for-the-badge) ![OpenCode](https://img.shields.io/badge/OpenCode-1E88E5?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG_Architecture-FF6F00?style=for-the-badge) |
+| **Dev & Deployment** | ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) |
+
+### Creative Production & Office Suite (MI Tech Arsenal)
 | Category | Software |
 | :--- | :--- |
-| **Video Editing** | ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-000000?style=for-the-badge&logo=davinci-resolve&logoColor=white) ![Filmora](https://img.shields.io/badge/Filmora-00C9A7?style=for-the-badge) |
-| **Design** | ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white) ![Affinity](https://img.shields.io/badge/Affinity_Suite-1B1B1B?style=for-the-badge&logo=affinity&logoColor=white) |
-| **Productivity** | ![MS Office](https://img.shields.io/badge/MS_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white) ![PDF Element](https://img.shields.io/badge/PDF_Element-FF5722?style=for-the-badge) |
-
-### 📱 System & OS Customization
-| Platform | Specialization |
-| :--- | :--- |
-| **Windows** | ![Custom PC](https://img.shields.io/badge/Intel_i5--12400F-0071C5?style=for-the-badge&logo=intel&logoColor=white) ![AMD RX 6600](https://img.shields.io/badge/AMD_RX6600-ED1C24?style=for-the-badge&logo=amd&logoColor=white) |
-| **Android** | ![Rooted](https://img.shields.io/badge/Rooted-Moto_G64-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![Custom ROM](https://img.shields.io/badge/YAAP-Custom_ROM-00B0FF?style=for-the-badge) |
+| **Video & Design** | ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-1A1A1A?style=for-the-badge&logo=davinciresolve&logoColor=white) ![Affinity Suite](https://img.shields.io/badge/Affinity_Suite-1B1B1B?style=for-the-badge&logo=affinity&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white) |
+| **Productivity** | ![Microsoft Word](https://img.shields.io/badge/MS_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white) ![Microsoft PowerPoint](https://img.shields.io/badge/MS_PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white) ![Microsoft Access](https://img.shields.io/badge/MS_Access-A4373A?style=for-the-badge&logo=microsoftaccess&logoColor=white) |
 
 ---
 
-## 🖥️ Hardware Rig
-* **CPU:** Intel i5-12400F
-* **GPU:** RX 6600 8GB
-* **RAM:** 16GB 6000MHz DDR5
-* **Mobile:** Moto G64
+## Featured Projects
+
+* **[DuoRhythm](https://github.com/MI-Musanna/DuoRhythm)** — Native Android productivity and dual-portal (Student & Worker) management app featuring multi-profile isolation, class attendance tracking, task/goal pipelines, and home-screen widgets.
+* **[Eutonus](https://github.com/MI-Musanna)** — Native Android fitness, mobility, and nutrition application with structured bodyweight/tendon routines, anatomical exercise guides, and dynamic calorie/hydration tracking.
+* **[FamSync](https://github.com/MI-Musanna)** — Family coordination and shared utility application built for streamlined household organization.
+* **[Yelena AI](https://github.com/MI-Musanna/Yelena-AI)** — Custom Retrieval-Augmented Generation (RAG) AI assistant deployed on Vercel.
+* **[MI Tech Arsenal](https://mitecharsenal.blogspot.com)** — Tech blog, software documentation, and creator brand focused on open-source tools, local AI, and system optimization.
 
 ---
 
-## 📂 Active Projects
-* **[Yelena-AI](https://github.com/LittleEagle2007/Yelena-AI):** Custom RAG-based AI assistant.
-* **[OpenSource](https://github.com/LittleEagle2007/OpenSource):** Curated OS software for PC and Android.
-* **MI Tech Arsenal:** Tech blog and open-source documentation.
+## Workstation, Homelab & Mobile Setup
+
+* **Primary Workstation:** Intel Core i5-12400F | AMD Radeon RX 6600 8GB | 16GB DDR5 6000MHz | GIGABYTE B760M DS3H | NVMe + SATA SSD + 1TB HDD | Marsriva MR-UF1250 UPS
+* **Portable & Home Server:** Lenovo IdeaPad Slim 3 (15IRH10) | Self-Hosted Mini PC Server (2TB offline archive & cross-device Syncthing mesh)
+* **Mobile & OS Modding:** Moto G64 running rooted **YAAP Custom ROM**
 
 ---
 
-## 📊 Stats & Activity
-![Commits](https://img.shields.io/badge/Contributions-133+-orange?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Learning-green?style=for-the-badge)
+## Connect
 
----
-
-## 🤝 Let's Connect
-* 📧 Email: **m2129090@gmail.com**
-* 🌐 Blog: [MI Tech Arsenal](https://mitecharsenal.blogspot.com)
-* 📘 Facebook: [Mahdi Islam](https://www.facebook.com/profile.php?id=61553579514428)
-
----
-*"Late-night coding and high-productivity routines."* ⚡
+* **Portfolio:** [mi-musanna.github.io](https://mi-musanna.github.io)
+* **All Links:** [taplink.cc/mi2007](https://taplink.cc/mi2007)
+* **Tech Blog:** [MI Tech Arsenal](https://mitecharsenal.blogspot.com)
+* **Facebook:** [Mahdi Islam Musanna](https://www.facebook.com/profile.php?id=61553579514428)
+* **Email:** `m2129090@gmail.com`
