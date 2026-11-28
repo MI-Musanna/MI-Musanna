@@ -25,10 +25,10 @@ Computer Science and Technology (CST) student and Class Representative based in 
 | **AI & Agents** | ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Hermes Agent](https://img.shields.io/badge/Hermes_Agent-5E35B1?style=for-the-badge) ![OpenCode](https://img.shields.io/badge/OpenCode-1E88E5?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG_Architecture-FF6F00?style=for-the-badge) |
 | **Dev & Deployment** | ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) |
 
-### Systems, Automation & Media Production
+### Systems, CLI & Media Production
 | Category | Tools & Utilities |
 | :--- | :--- |
-| **Systems, Sync & CLI** | ![Syncthing](https://img.shields.io/badge/Syncthing-0891D1?style=for-the-badge&logo=syncthing&logoColor=white) ![ADB & scrcpy](https://img.shields.io/badge/ADB_%26_scrcpy-3DDC84?style=for-the-badge&logo=android&logoColor=black) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white) ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white) |
+| **Systems, Root & CLI** | ![ADB & scrcpy](https://img.shields.io/badge/ADB_%26_scrcpy-3DDC84?style=for-the-badge&logo=android&logoColor=black) ![Termux](https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=termux&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white) ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white) |
 | **Video & Visual Design** | ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-1A1A1A?style=for-the-badge&logo=davinciresolve&logoColor=white) ![Affinity Suite](https://img.shields.io/badge/Affinity_Suite-1B1B1B?style=for-the-badge&logo=affinity&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white) |
 
 ---
@@ -43,10 +43,10 @@ Computer Science and Technology (CST) student and Class Representative based in 
 
 ---
 
-## Workstation, Homelab & Mobile Setup
+## Workstation & Mobile Setup
 
-* **Primary Workstation:** Intel Core i5-12400F | AMD Radeon RX 6600 8GB | 16GB DDR5 6000MHz | GIGABYTE B760M DS3H | NVMe + SATA SSD + 1TB HDD | Marsriva MR-UF1250 UPS
-* **Portable & Home Server:** Lenovo IdeaPad Slim 3 (15IRH10) | Self-Hosted Mini PC Server (2TB offline archive & cross-device Syncthing mesh)
+* **Primary Workstation:** Intel Core i5-12400F | AMD Radeon RX 6600 8GB | 16GB DDR5 6000MHz | GIGABYTE B760M DS3H | 512GB NVMe + 256GB SATA SSD + 1TB HDD | Marsriva MR-UF1250 UPS
+* **Laptop:** Lenovo IdeaPad Slim 3 (15IRH10)
 * **Mobile & OS Modding:** Moto G64 running rooted **YAAP Custom ROM**
 
 ---
